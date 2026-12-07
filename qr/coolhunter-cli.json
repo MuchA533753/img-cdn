@@ -13,7 +13,7 @@
     "branch": "main"
   },
   "updatePolicy": "overwrite-in-place",
-  "capturedAt": "2026-11-30",
-  "expiresAt": "2026-12-07",
+  "capturedAt": "2026-12-07",
+  "expiresAt": "2026-12-14",
   "notes": "微信群二维码有效期 7 天，每周覆盖同名文件更新，URL 保持不变。"
 }
